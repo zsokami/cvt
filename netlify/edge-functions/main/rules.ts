@@ -469,7 +469,6 @@ export const RULES = `rules:
 - DOMAIN-SUFFIX,switchadhub.com,💩 ‍广告
 - DOMAIN-SUFFIX,sycbbs.com,💩 ‍广告
 - DOMAIN-SUFFIX,synacast.com,💩 ‍广告
-- DOMAIN-SUFFIX,sysdig.com,💩 ‍广告
 - DOMAIN-SUFFIX,talkingdata.com,💩 ‍广告
 - DOMAIN-SUFFIX,talkingdata.net,💩 ‍广告
 - DOMAIN-SUFFIX,tansuotv.com,💩 ‍广告
@@ -1962,6 +1961,7 @@ export const RULES = `rules:
 - DOMAIN-SUFFIX,agro.hk,✈️ ‍起飞
 - DOMAIN-SUFFIX,ai.dev,✈️ ‍起飞
 - DOMAIN-SUFFIX,ai.studio,✈️ ‍起飞
+- DOMAIN-SUFFIX,aicu.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,aidc.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,aihub.top,✈️ ‍起飞
 - DOMAIN-SUFFIX,aiosearch.com,✈️ ‍起飞
@@ -2722,6 +2722,7 @@ export const RULES = `rules:
 - DOMAIN-SUFFIX,daliulian.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,danbooru.donmai.us,✈️ ‍起飞
 - DOMAIN-SUFFIX,danke4china.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,danmakus.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,darmau.co,✈️ ‍起飞
 - DOMAIN-SUFFIX,darpa.mil,✈️ ‍起飞
 - DOMAIN-SUFFIX,darrenliuwei.com,✈️ ‍起飞
@@ -5183,6 +5184,7 @@ export const RULES = `rules:
 - DOMAIN-SUFFIX,southnews.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,southpark.cc.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,sowers.org.hk,✈️ ‍起飞
+- DOMAIN-SUFFIX,spacedesk.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,spaceforce.mil,✈️ ‍起飞
 - DOMAIN-SUFFIX,spaces.hightail.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,spacex.com,✈️ ‍起飞
@@ -6526,6 +6528,7 @@ export const RULES = `rules:
 - DOMAIN,wmsjsteam.com,🛩️ ‍墙内
 - DOMAIN,dl.steam.clngaa.com,🛩️ ‍墙内
 - DOMAIN,dl.steam.ksyna.com,🛩️ ‍墙内
+- DOMAIN,gstore.val.manlaxy.com,🛩️ ‍墙内
 - DOMAIN,st.dl.bscstorage.net,🛩️ ‍墙内
 - DOMAIN,st.dl.eccdnx.com,🛩️ ‍墙内
 - DOMAIN,st.dl.pinyuncloud.com,🛩️ ‍墙内
@@ -6534,6 +6537,7 @@ export const RULES = `rules:
 - DOMAIN,steampowered.com.8686c.com,🛩️ ‍墙内
 - DOMAIN,steamstatic.com.8686c.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,foxmail.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,gcloudsvcs.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,gtimg.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,idqqimg.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,igamecj.com,🛩️ ‍墙内
@@ -6840,6 +6844,12 @@ export const RULES = `rules:
 - DOMAIN-SUFFIX,zhuihd.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,cmbchina.com,🛩️ ‍墙内
 - DOMAIN-SUFFIX,95516.com,🛩️ ‍墙内
+- DOMAIN,cn.download.nvidia.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,made-in-china.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,micstatic.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,focuschina.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,vemic.com,🛩️ ‍墙内
+- DOMAIN-SUFFIX,trademessenger.com,🛩️ ‍墙内
 - IP-CIDR,8.128.0.0/10,🛩️ ‍墙内,no-resolve
 - IP-CIDR,8.209.32.0/22,🛩️ ‍墙内,no-resolve
 - IP-CIDR,8.209.40.0/21,🛩️ ‍墙内,no-resolve
